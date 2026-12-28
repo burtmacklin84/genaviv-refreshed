@@ -1,0 +1,5 @@
+# Whitelist: ignore everything, then allow only the published files.
+*
+!/.gitignore
+!/genaviv-refreshed.css
+!/genaviv-refreshed-test.css
